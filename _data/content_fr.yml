@@ -4,18 +4,22 @@
 
 lang: fr
 og_locale: fr_FR
-page_title: Sèdofi Hope Lanmayikpohoue | Chercheur en IA et cybersécurité
+page_title: Sèdofi Hope Lanmayikpohoue | Chercheur en IA et en cybersécurité
 news_page_title: Actualités | Sèdofi Hope Lanmayikpohoue
 description: >-
-  Page personnelle de Sèdofi Hope Lanmayikpohoue (Sedofi Hope Lanmayikpohoue),
-  doctorant en Sciences de l'Ingénieur à l'UNSTIM, Bénin. Recherche en IA pour la
-  cybersécurité et la surveillance environnementale.
+  Page académique personnelle de Sèdofi Hope Lanmayikpohoue (Sedofi Hope
+  Lanmayikpohoue), doctorant en Sciences de l'Ingénieur (Intelligence
+  Artificielle) à l'UNSTIM, Bénin. Recherche en IA pour la cybersécurité et la
+  surveillance environnementale.
+news_description: >-
+  Actualités et activités scientifiques de Sèdofi Hope Lanmayikpohoue :
+  publications, conférences, distinctions et étapes de recherche.
 
 ui:
   skip: Aller au contenu principal
   nav_label: Sections
   links_label: Liens
-  photo_alt: Sedofi Hope Lanmayikpohoue
+  photo_alt: Sèdofi Hope Lanmayikpohoue
   to_top: haut de page
   cv: CV (PDF)
   cv_other_language: CV (PDF, en anglais)
@@ -55,11 +59,11 @@ languages:
 sidebar:
   affiliation: UNSTIM, Bénin
   affiliation_url: https://www.unstim.bj
-  research_line: À la croisée de l'IA, du génie logiciel et de la cybersécurité.
-  location: Abomey-Calavi, Bénin
+  research_line: IA pour la cybersécurité et la surveillance environnementale.
+  location: Bohicon, Bénin
 
 jsonld:
-  job_title: Doctorant en Sciences de l'Ingénieur (Intelligence Artificielle) et assistant d'enseignement en génie informatique
+  job_title: Doctorant en Sciences de l'Ingénieur (Intelligence Artificielle) et assistant d'enseignement en informatique et en calcul scientifique
   affiliation:
     - name: Université Nationale des Sciences, Technologies, Ingénierie et Mathématiques (UNSTIM)
       url: https://www.unstim.bj
@@ -71,15 +75,17 @@ jsonld:
   member_of:
     - name: FRIARE
       url: https://friare.org
+  member_of:
+    - name: AI4Africa Ignition
+      url: https://ai4africaignition.org
   address:
-    locality: Abomey-Calavi
+    locality: Bohicon
     country: BJ
   knows_about:
     - IA pour la cybersécurité
-    - Détection de vulnérabilités dans le code source
-    - Réseaux de neurones sur graphes
+    - Détection automatique de vulnérabilités dans le code source
     - IA pour la surveillance environnementale
-    - Télédétection
+    - Télédétection et modélisation hydrodynamique
     - Investigation numérique
 
 # Libellés courts de la barre. Les titres de section et le menu déroulant
@@ -111,19 +117,19 @@ sections:
   skills: Compétences techniques
 
 about: |
-  Je suis doctorant en Sciences de l'Ingénieur, spécialité Intelligence Artificielle, à l'[Université Nationale des Sciences, Technologies, Ingénierie et Mathématiques (UNSTIM)](https://www.unstim.bj), au Bénin, où je suis également assistant d'enseignement en informatique et en calcul scientifique. J'ai obtenu mon diplôme d'ingénieur en 2024 à l'École Nationale Supérieure de Génie Mathématique et Modélisation ([ENSGMM](https://ensgmm.unstim.bj)), avec un mémoire sur la détection automatique des vulnérabilités XSS et par injection SQL à l'aide des graphes de propriétés de code et des réseaux de neurones sur graphes, sous la direction du Dr Géraud Azehoun Pazou, qui encadre également mes travaux de doctorat.
+  Je suis doctorant en Sciences de l'Ingénieur, spécialité Intelligence Artificielle, à l'[Université Nationale des Sciences, Technologies, Ingénierie et Mathématiques (UNSTIM)](https://www.unstim.bj), au Bénin, où je suis également assistant d'enseignement en informatique et en calcul scientifique. Mes travaux doctoraux, encadrés par le Dr Géraud Azehoun Pazou, portent sur la modélisation de la dynamique sédimentaire et la restauration écologique du lac Ahémé dans un contexte post-dragage.
 
-  Mes travaux se situent à l'intersection de l'intelligence artificielle et de la cybersécurité. Ils s'étendent aujourd'hui à la surveillance environnementale par l'IA, objet de mon projet de thèse sur les plans d'eau continentaux du Bénin.
+  Chercheur en intelligence artificielle, je travaille à l'intersection de la cybersécurité et de la surveillance environnementale. J'ai obtenu mon diplôme d'ingénieur en 2024 à l'École Nationale Supérieure de Génie Mathématique et Modélisation ([ENSGMM](https://ensgmm.unstim.bj)), avec un mémoire sur la détection automatique des vulnérabilités XSS et par injection SQL à l'aide des graphes de propriétés de code et des réseaux de neurones sur graphes.
 
   Je suis ouvert aux collaborations et aux échanges, n'hésitez donc pas à me contacter.
 
 research:
   - label: IA pour la cybersécurité
-    text: apprentissage automatique et méthodes à base de graphes appliqués aux problèmes de sécurité, avec un intérêt pour la détection automatique des vulnérabilités dans le code source et la conception d'outils d'automatisation des tests de sécurité
+    text: apprentissage automatique et méthodes à base de graphes appliqués aux problèmes de sécurité, avec un intérêt pour la détection automatique des vulnérabilités dans le code source et la conception d'outils d'automatisation des tests de sécurité.
   - label: IA pour la surveillance environnementale
-    text: télédétection, modélisation hydrodynamique et apprentissage profond appliqués aux plans d'eau continentaux (projet de thèse)
+    text: télédétection, modélisation hydrodynamique et apprentissage profond appliqués aux plans d'eau continentaux, avec un accent sur la dynamique sédimentaire et la restauration écologique (travaux doctoraux).
   - label: Investigation numérique
-    text: apport des méthodes d'apprentissage à l'analyse de preuves et à la conduite d'investigations
+    text: utilisation de méthodes fondées sur l'apprentissage pour appuyer les investigations numériques et l'analyse de preuves.
 
 # Ordre antichronologique, la plus récente en haut. Mêmes conventions que
 # content_en.yml (titre, texte, liens, {count_clause}).
@@ -141,7 +147,7 @@ news:
     text: Les deux résumés sont retenus pour le colloque qui se tient sur le campus universitaire d'Abomey du 13 au 16 octobre 2026, sur le thème des STIM et de l'innovation technologique pour le développement durable. Le premier, sur la détection des vulnérabilités logicielles par l'IA, est accepté en poster ; le second, sur la vision par ordinateur pour l'agriculture de précision, en communication orale.
   - date: juin 2026
     title: Article accepté à CARI 2026
-    text: Nos travaux sur la détection automatique des vulnérabilités dans le code source, fondés sur les graphes de propriétés de code et un transformer sur graphes hétérogènes, sont acceptés à CARI 2026. L'article paraîtra dans la série Lecture Notes in Computer Science de Springer.
+    text: Nos travaux sur la détection automatique des vulnérabilités dans le code source, fondés sur les graphes de propriétés de code et un transformer sur graphes hétérogènes, sont acceptés à CARI 2026. L'article paraîtra dans les actes de la conférence publiés par Springer.
   - date: novembre 2025
     title: Atelier sur la génération augmentée par recherche
     text: Animation d'un atelier pratique intitulé « Créez votre chatbot documentaire avec le RAG » au Benin Workshop on Artificial Intelligence (BWAI 2025), à l'Université d'Abomey-Calavi. La séance a couvert l'indexation documentaire, la recherche de passages, la génération de réponses, ainsi que des techniques avancées, et s'est conclue par une démonstration.
@@ -194,7 +200,7 @@ publications:
         - name: Mahugnon Géraud Azehoun Pazou
         - name: John Oscar Raoul Aoga
         - name: Miton Abel Konnon
-      reference: "In *Proceedings of the 18th African Conference on Research in Computer Science and Applied Mathematics (CARI 2026)*, Abomey-Calavi, Benin, 21 to 24 October 2026. Lecture Notes in Computer Science, Springer."
+      reference: "In *Proceedings of the 18th African Conference on Research in Computer Science and Applied Mathematics (CARI 2026)*, Cotonou, Benin, 21 to 24 October 2026. Springer."
       pdf: ""
       slides: "/assets/publications/slides-cari-2026.pdf"
       doi: ""
@@ -263,8 +269,11 @@ awards:
     count: ""
 
 education:
-  - period: En cours # TODO remplacer par "[année] à aujourd'hui"
-    text: "Doctorat en Sciences de l'Ingénieur, spécialité Intelligence Artificielle, UNSTIM, Bénin. Projet de thèse sur la surveillance des plans d'eau continentaux par l'IA. Directeur de thèse : Dr Géraud Azehoun Pazou."
+  - period: novembre 2026 à aujourd'hui
+    text: "Doctorat en Sciences de l'Ingénieur, spécialité Intelligence Artificielle, UNSTIM, Bénin."
+    lines:
+      - "Thèse : *Modélisation de la dynamique sédimentaire et de la restauration écologique du lac Ahémé dans un contexte post-dragage.*"
+      - "Directeur de thèse : Dr Géraud Azehoun Pazou."
   - period: 2021 à 2024
     text: Diplôme d'ingénieur de conception en Informatique, Logistique et Recherche Opérationnelle, École Nationale Supérieure de Génie Mathématique et Modélisation (ENSGMM), Abomey, Bénin.
     lines:
@@ -279,25 +288,32 @@ education:
 # `role` s'affiche en gras, suivi de l'organisation et du lieu, puis de la
 # description. Chacun de ces champs peut être absent.
 experience:
-  - period: août 2025 à aujourd'hui
+  - period: août 2025 à octobre 2026
     role: Développeur spécialiste en cybersécurité
     org: COSIT BENIN
     place: Abomey-Calavi
-    text: Tests de sécurité d'applications web et développement mobile.
+    text: Développement d'applications mobiles avec Flutter, et tests d'intrusion et évaluation de la sécurité des applications web.
   - period: janvier 2025 à octobre 2025
     role: Développeur backend et IA
     org: EMES SARL
     place: Cotonou
-    text: Backend de microservice, API REST de traitement de données, recherches sur les systèmes RAG.
+    text: Microservice Python avec FastAPI pour le traitement et l'analyse de données, API passerelle avec Express.js, intégration de différentes sources de données, et modèles d'apprentissage automatique pour la classification, la prédiction et la détection d'anomalies.
   - period: août 2023 à octobre 2023
     role: Développeur mobile
     org: MIFY SARL
     place: Abomey-Calavi
-    text: Développement d'applications mobile et recherche sur la technologie blockchain (stage).
+    text: Développement d'applications mobiles et recherche sur la technologie blockchain (stage).
 
 # Associations et engagements. Mêmes champs que l'expérience, plus `links`
 # facultatif vers le site de l'organisation (comme pour les communications).
 service:
+  - period: novembre 2026 à aujourd'hui
+    role: Membre et contributeur, programme Atlas
+    org: AI4Africa Ignition, Pôle Souveraineté et Gouvernance, Building Block consacré à la souveraineté numérique et à l'IA
+    text: Contribution à la rédaction des fiches pays du Bénin et du Togo et du livre blanc sur la souveraineté numérique et l'intelligence artificielle, appuyée par une recherche documentaire sur les stratégies nationales d'IA, la gouvernance numérique, les institutions et les initiatives publiques.
+    links: 
+      - label: ai4africaignition.org
+        url: https://ai4africaignition.org
   - period: janvier 2025 à aujourd'hui
     role: Membre et contributeur, département Innovation, Recherche et Développement (IRD)
     org: Association FRIARE pour une intelligence artificielle responsable et efficiente
@@ -314,5 +330,5 @@ service:
 skills: ""
 
 footer:
-  location: Abomey-Calavi, Bénin
+  location: Bohicon, Bénin
   rights: Tous droits réservés

@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Fonts, hosted locally (see assets/fonts/README.md).
+   Fonts, hosted locally (see assets/fonts/NOTICE.txt).
    Source Serif 4 for headings, Source Sans 3 for text, both variable,
    Latin and Latin Extended.
    ========================================================================== */
@@ -112,8 +112,6 @@ a:hover { text-decoration-thickness: 2px; }
 }
 
 strong { font-weight: 600; }
-
-.muted { color: var(--muted); }
 
 [hidden] { display: none !important; }
 
