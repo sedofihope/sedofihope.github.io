@@ -1,0 +1,43 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build and check site
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+          bundler-cache: true
+
+      - name: Validate YAML syntax
+        run: |
+          ruby -ryaml -e '
+            files = Dir.glob("**/*.{yml,yaml}", File::FNM_DOTMATCH).reject do |path|
+              path.start_with?(".git/", "vendor/", "_site/", ".bundle/")
+            end.sort
+            files.each { |path| YAML.parse_file(path) }
+            puts "YAML syntax OK (#{files.size} files)"
+          '
+
+      - name: Build site
+        env:
+          JEKYLL_ENV: production
+        run: bundle exec jekyll build
+
+      - name: Check local resources and internal links
+        run: python3 scripts/check_site.py _site

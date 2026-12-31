@@ -12,15 +12,19 @@ og_locale: en_GB
 page_title: Sèdofi Hope Lanmayikpohoue | AI and Cybersecurity Researcher
 news_page_title: News | Sèdofi Hope Lanmayikpohoue
 description: >-
-  Personal page of Sèdofi Hope Lanmayikpohoue (Sedofi Hope Lanmayikpohoue),
-  doctoral student in Engineering Sciences at UNSTIM, Benin. Research on AI for
-  cybersecurity and environmental monitoring.
+  Personal academic page of Sèdofi Hope Lanmayikpohoue (Sedofi Hope
+  Lanmayikpohoue), doctoral student in Engineering Sciences (Artificial
+  Intelligence) at UNSTIM, Benin. Research in AI for cybersecurity and
+  environmental monitoring.
+news_description: >-
+  News and scientific activities of Sèdofi Hope Lanmayikpohoue: publications,
+  conferences, awards and research milestones.
 
 ui:
   skip: Skip to main content
   nav_label: Sections
   links_label: Links
-  photo_alt: Sedofi Hope Lanmayikpohoue
+  photo_alt: Sèdofi Hope Lanmayikpohoue
   to_top: back to top
   cv: CV (PDF)
   cv_other_language: CV (PDF, in French)
@@ -60,11 +64,11 @@ languages:
 sidebar:
   affiliation: UNSTIM, Benin
   affiliation_url: https://www.unstim.bj
-  research_line: Focusing on the intersection of AI, software engineering and cybersecurity.
-  location: Abomey-Calavi, Benin
+  research_line: AI for cybersecurity and environmental monitoring.
+  location: Bohicon, Benin
 
 jsonld:
-  job_title: Doctoral student in Engineering Sciences (Artificial Intelligence) and teaching assistant in computer engineering
+  job_title: Doctoral student in Engineering Sciences (Artificial Intelligence) and teaching assistant in computer science and scientific computing
   affiliation:
     - name: National University of Sciences, Technologies, Engineering and Mathematics (UNSTIM)
       url: https://www.unstim.bj
@@ -76,15 +80,17 @@ jsonld:
   member_of:
     - name: FRIARE
       url: https://friare.org
+  member_of:
+    - name: AI4Africa Ignition
+      url: https://ai4africaignition.org
   address:
-    locality: Abomey-Calavi
+    locality: Bohicon
     country: BJ
   knows_about:
     - AI for cybersecurity
-    - Vulnerability detection in source code
-    - Graph neural networks
+    - Automated vulnerability detection in source code
     - AI for environmental monitoring
-    - Remote sensing
+    - Remote sensing and hydrodynamic modelling
     - Digital forensics
 
 # Short labels for the top bar. Section headings and the "Menu" drop-down
@@ -116,19 +122,19 @@ sections:
   skills: Technical Skills
 
 about: |
-  I am a doctoral student in Engineering Sciences, specialising in Artificial Intelligence, at the [National University of Sciences, Technologies, Engineering and Mathematics (UNSTIM)](https://www.unstim.bj), Benin, where I also work as a teaching assistant in computer science and scientific computing. I received my engineering degree in 2024 from the National Higher School of Mathematical Engineering and Modelling ([ENSGMM](https://ensgmm.unstim.bj)), where my final-year thesis dealt with the automated detection of XSS and SQL injection vulnerabilities through code property graphs and graph neural networks, under the supervision of Dr Géraud Azehoun Pazou, who also supervises my doctoral research.
+  I am a doctoral student in Engineering Sciences, specialising in Artificial Intelligence, at the [National University of Sciences, Technologies, Engineering and Mathematics (UNSTIM)](https://www.unstim.bj), Benin, where I also work as a teaching assistant in computer science and scientific computing. My doctoral research, supervised by Dr Géraud Azehoun Pazou, focuses on modelling sedimentary dynamics and ecological restoration of Lake Ahémé in a post-dredging context.
 
-  My work sits at the intersection of artificial intelligence and cybersecurity. It now extends to AI-based environmental monitoring, which is the subject of my doctoral project on inland water bodies in Benin.
+  As an artificial intelligence researcher, I work at the intersection of cybersecurity and environmental monitoring. I received my engineering degree in 2024 from the National Higher School of Mathematical Engineering and Modelling ([ENSGMM](https://ensgmm.unstim.bj)), where my final-year thesis dealt with the automated detection of XSS and SQL injection vulnerabilities using code property graphs and graph neural networks.
 
   I am open to collaboration and discussion, so please feel free to get in touch.
 
 research:
   - label: AI for Cybersecurity
-    text: machine learning and graph-based methods applied to security problems, with an interest in the automated detection of vulnerabilities in source code and designing tools for the automation of security testing
+    text: Machine learning and graph-based methods applied to security problems, with an interest in the automated detection of vulnerabilities in source code and the design of tools for security testing automation.
   - label: AI for Environmental Monitoring
-    text: remote sensing, hydrodynamic modelling and deep learning applied to inland water bodies (doctoral project)
+    text: Remote sensing, hydrodynamic modelling and deep learning applied to inland water bodies, with a focus on sedimentary dynamics and ecological restoration (doctoral research).
   - label: Digital Forensics
-    text: use of learning-based methods to support investigation and evidence analysis
+    text: Use of learning-based methods to support digital investigations and evidence analysis.
 
 # Reverse chronological order, most recent first. Each entry: a bold title,
 # two or three sentences, and optional links. A link with `file` instead of
@@ -149,7 +155,7 @@ news:
     text: Both abstracts have been accepted for the colloquium held on the Abomey campus from 13 to 16 October 2026, on the theme of science, technology, engineering, mathematics and innovation for sustainable development. The first, on AI-based detection of software vulnerabilities, was accepted as a poster; the second, on computer vision for precision agriculture, as an oral presentation.
   - date: June 2026
     title: Paper accepted at CARI 2026
-    text: Our work on the automated detection of vulnerabilities in source code, based on code property graphs and a heterogeneous graph transformer, has been accepted at CARI 2026. The paper will appear in the Lecture Notes in Computer Science series published by Springer.
+    text: Our work on the automated detection of vulnerabilities in source code, based on code property graphs and a heterogeneous graph transformer, has been accepted at CARI 2026. The paper will appear in the conference proceedings published by Springer.
   - date: November 2025
     title: Workshop on retrieval-augmented generation
     text: Ran a hands-on workshop entitled "Build your own document chatbot with RAG" at the Benin Workshop on Artificial Intelligence (BWAI 2025), University of Abomey-Calavi. The session covered document indexing, passage retrieval and answer generation, as well as advanced techniques, and ended with a demonstration.
@@ -203,7 +209,7 @@ publications:
         - name: Mahugnon Géraud Azehoun Pazou
         - name: John Oscar Raoul Aoga
         - name: Miton Abel Konnon
-      reference: "In *Proceedings of the 18th African Conference on Research in Computer Science and Applied Mathematics (CARI 2026)*, Abomey-Calavi, Benin, 21 to 24 October 2026. Lecture Notes in Computer Science, Springer."
+      reference: "In *Proceedings of the 18th African Conference on Research in Computer Science and Applied Mathematics (CARI 2026)*, Cotonou, Benin, 21 to 24 October 2026. Springer."
       pdf: "" # e.g. /assets/publications/vulhgt-cari2026.pdf
       slides: "/assets/publications/slides-cari-2026.pdf" # e.g. /assets/publications/vulhgt-cari2026-slides.pdf
       doi: "" # e.g. 10.1007/...
@@ -275,8 +281,11 @@ awards:
 # `lines` are extra lines under the entry; `file` is a document in the
 # repository, linked only when it exists.
 education:
-  - period: Ongoing # TODO replace with "[year] to present"
-    text: "PhD in Engineering Sciences, specialisation: Artificial Intelligence, UNSTIM, Benin. Doctoral project on AI-based monitoring of inland water bodies. Thesis supervisor: Dr Géraud Azehoun Pazou."
+  - period: November 2026 to present
+    text: "PhD in Engineering Sciences, specialisation: Artificial Intelligence, UNSTIM, Benin."
+    lines:
+      - "Thesis: *Modelling Sedimentary Dynamics and Ecological Restoration of Lake Ahémé in a Post-Dredging Context.*"
+      - "Thesis supervisor: Dr Géraud Azehoun Pazou."
   - period: 2021 to 2024
     text: Engineering degree in Computer Science, Logistics and Operations Research, National Higher School of Mathematical Engineering and Modelling (ENSGMM), Abomey, Benin.
     lines:
@@ -291,27 +300,34 @@ education:
 # `role` is shown in bold, then the organisation and the place, then the
 # description. Any of them may be left out.
 experience:
-  - period: August 2025 to present
+  - period: August 2025 to October 2026
     role: Developer specialised in cybersecurity
     org: COSIT BENIN
     place: Abomey-Calavi
-    text: Web application security testing and mobile development.
+    text: Mobile application development with Flutter, and penetration testing and security assessment of web applications.
   - period: January 2025 to October 2025
     role: Backend and AI developer
     org: EMES SARL
     place: Cotonou
-    text: Microservice backend, REST API for data processing, research on retrieval-augmented generation.
+    text: Python microservice with FastAPI for data processing and analysis, Express.js gateway API, integration of different data sources, and machine learning models for classification, prediction and anomaly detection.
   - period: August 2023 to October 2023
     role: Mobile developer
     org: MIFY SARL
     place: Abomey-Calavi
-    text: Mobile applications development and research on blockchain technology (internship).
+    text: Mobile application development and research on blockchain technology (internship).
 
 # Associations and community roles. Same fields as experience, plus optional
 # `links` to the organisation's website (as in communications).
 service:
+  - period: November 2026 to present
+    role: Member and contributor, Atlas programme
+    org: AI4Africa Ignition, Sovereignty and Governance Cluster, Building Block on Digital Sovereignty and AI
+    text: Contribution to the drafting of the Benin and Togo country factsheets and of the white paper on digital sovereignty and artificial intelligence, supported by documentary research on national AI strategies, digital governance, institutions and public initiatives.
+    links: 
+      - label: ai4africaignition.org
+        url: https://ai4africaignition.org/en
   - period: January 2025 to present
-    role: Member and Contributor, Innovation, Research and Development (IRD) department
+    role: Member and contributor, Innovation, Research and Development (IRD) department
     org: FRIARE association for a responsible and efficient artificial intelligence
     text: Contributions to the department's activities.
     links: 
@@ -326,5 +342,5 @@ service:
 skills: ""
 
 footer:
-  location: Abomey-Calavi, Benin
+  location: Bohicon, Benin
   rights: All rights reserved

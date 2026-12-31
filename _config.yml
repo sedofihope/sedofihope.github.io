@@ -79,6 +79,7 @@ exclude:
   - vendor
   - .bundle
   - .jekyll-cache
+  - scripts
   - 20*.txt
   - 20*.md
   - session*.md
