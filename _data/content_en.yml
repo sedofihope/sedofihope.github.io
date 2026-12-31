@@ -80,7 +80,6 @@ jsonld:
   member_of:
     - name: FRIARE
       url: https://friare.org
-  member_of:
     - name: AI4Africa Ignition
       url: https://ai4africaignition.org
   address:
